@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+
+    <!-- <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded"
+    /> -->
+    <link rel="stylesheet" href="styles.css" />
+    <title>Finance — Dashboard (HTML+CSS)</title>
+  </head>
+  <body>
+    <div class="app">
+      <div class="page page--home">
+        <section class="home-hero">
+          <div class="home-hero-actions">
+            <div class="c-icon-pill">
+              <button class="c-icon-pill__btn">
+                <span class="material-symbols-rounded">notifications</span>
+              </button>
+
+              <button class="c-icon-pill__btn">
+                <span class="material-symbols-rounded">side_navigation</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="home-hero__content">
+            <h1 class="home-hero__title">Мой Капитал</h1>
+
+            <div class="home-hero__row">
+              <div class="home-hero__amount">
+                <span class="home-hero__amount-main">6 000</span>
+                <span class="home-hero__amount-minor">.63₽</span>
+              </div>
+
+              <button class="home-hero__scan c-icon-btn" type="button">
+                <span class="material-symbols-rounded">qr_code_scanner</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-summary">
+          <div class="c-summary-card c-summary-card--state">
+            <div class="c-summary-card__title">Баланс</div>
+            <div class="c-summary-card__value">6 000.63 ₽</div>
+          </div>
+          <div class="c-summary-card c-summary-card--delta">
+            <div class="c-summary-card__title">Сегодня</div>
+            <div class="c-summary-card__value">500.00 ₽</div>
+          </div>
+        </section>
+
+        <section class="home-quick-actions">
+          <div class="home-quick-action">
+            <button class="c-tile-btn">
+              <span class="material-symbols-rounded">south_east</span>
+            </button>
+            <div class="home-action__label">Расход</div>
+          </div>
+          <div class="home-quick-action">
+            <button class="c-tile-btn">
+              <span class="material-symbols-rounded">north_east</span>
+            </button>
+            <div class="home-action__label">Доход</div>
+          </div>
+          <div class="home-quick-action">
+            <button class="c-tile-btn">
+              <span class="material-symbols-rounded">compare_arrows</span>
+            </button>
+            <div class="home-action__label">Перевод</div>
+          </div>
+          <div class="home-quick-action">
+            <button class="c-tile-btn">
+              <span class="material-symbols-rounded">history</span>
+            </button>
+            <div class="home-action__label">История</div>
+          </div>
+        </section>
+
+        <section class="home-accounts">
+          <header class="c-section-header">
+            <h2 class="c-section-header__title">Счета</h2>
+        
+            <button class="c-section-header__menu-btn c-icon-btn" type="button">
+              <span class="material-symbols-rounded">more_vert</span>
+            </button>
+          </header>
+        
+          <div class="home-accounts__groups">
+            <section class="c-accounts-group">
+              <header class="c-group-header">
+                <div class="c-group-header__title">
+                  Банк <span class="c-group-header__chevron">▾</span>
+                </div>
+                <div class="c-group-header__meta">5 500.63₽</div>
+              </header>
+        
+              <div class="c-accounts-group__list">
+                <div class="c-account-row">
+                  <span class="c-account-row__icon">
+                    <span class="material-symbols-rounded">credit_card</span>
+                  </span>
+                  <div class="c-account-row__name">Тинькофф</div>
+                  <div class="c-account-row__amount">5 000.20₽</div>
+                </div>
+        
+                <div class="c-account-row">
+                  <span class="c-account-row__icon">
+                    <span class="material-symbols-rounded">credit_card</span>
+                  </span>
+                  <div class="c-account-row__name">СберБанк</div>
+                  <div class="c-account-row__amount">500.43₽</div>
+                </div>
+              </div>
+            </section>
+        
+            <section class="c-accounts-group">
+              <header class="c-group-header">
+                <div class="c-group-header__title">
+                  Наличные <span class="c-group-header__chevron">▾</span>
+                </div>
+                <div class="c-group-header__meta">500.00₽</div>
+              </header>
+        
+              <div class="c-accounts-group__list">
+                <div class="c-account-row">
+                  <span class="c-account-row__icon">
+                    <span class="material-symbols-rounded">account_balance_wallet</span>
+                  </span>
+                  <div class="c-account-row__name">Кошелёк</div>
+                  <div class="c-account-row__amount">500.00₽</div>
+                </div>
+                <div class="c-account-row">
+                  <span class="c-account-row__icon">
+                    <span class="material-symbols-rounded">account_balance_wallet</span>
+                  </span>
+                  <div class="c-account-row__name">Каточка</div>
+                  <div class="c-account-row__amount">0.00₽</div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
